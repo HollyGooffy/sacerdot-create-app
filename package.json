@@ -31,12 +31,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Sacerdot/sacerdot-create-app.git"
+    "url": "git+https://github.com/HollyGooffy/sacerdot-create-app.git"
   },
   "bugs": {
-    "url": "https://github.com/Sacerdot/sacerdot-create-app/issues"
+    "url": "https://github.com/HollyGooffy/sacerdot-create-app/issues"
   },
-  "homepage": "https://github.com/Sacerdot/sacerdot-create-app#readme",
+  "homepage": "https://github.com/HollyGooffy/sacerdot-create-app#readme",
   "publishConfig": {
     "access": "public"
   },
