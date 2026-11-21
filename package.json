@@ -4,7 +4,7 @@
   "description": "Deterministic CLI for creating Next.js and React + Vite projects",
   "type": "module",
   "bin": {
-    "sacerdot-create-app": "./dist/index.js"
+    "sacerdot-create-app": "dist/index.js"
   },
   "files": [
     "dist",
