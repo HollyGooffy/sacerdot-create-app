@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.next/
+.tmp-integration/
+.tmp-npm-cache/
+*.tsbuildinfo
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

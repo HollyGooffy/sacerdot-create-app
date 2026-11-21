@@ -1,0 +1,66 @@
+{
+  "name": "sacerdot-create-app",
+  "version": "0.1.0",
+  "description": "Deterministic CLI for creating Next.js and React + Vite projects",
+  "type": "module",
+  "bin": {
+    "sacerdot-create-app": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "check": "pnpm typecheck && pnpm build",
+    "audit": "pnpm audit",
+    "prepublishOnly": "pnpm check"
+  },
+  "keywords": [
+    "cli",
+    "nextjs",
+    "react",
+    "vite",
+    "typescript",
+    "fsd",
+    "shadcn",
+    "starter"
+  ],
+  "author": "Sacerdot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sacerdot/sacerdot-create-app.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sacerdot/sacerdot-create-app/issues"
+  },
+  "homepage": "https://github.com/Sacerdot/sacerdot-create-app#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "packageManager": "pnpm@10.18.2",
+  "pnpm": {
+    "overrides": {
+      "esbuild": "0.28.1"
+    }
+  },
+  "dependencies": {
+    "commander": "13.1.0",
+    "execa": "9.6.1",
+    "fs-extra": "11.4.1",
+    "picocolors": "1.1.1",
+    "prompts": "2.4.2"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "11.0.4",
+    "@types/node": "20.19.43",
+    "@types/prompts": "2.4.9",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3"
+  }
+}
