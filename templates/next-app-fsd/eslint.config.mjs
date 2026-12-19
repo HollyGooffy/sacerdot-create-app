@@ -15,6 +15,7 @@ export default defineConfig([
     settings: {
       "boundaries/elements": [
         { type: "app", pattern: "src/app/**" },
+        { type: "screens", pattern: "src/screens/**" },
         { type: "widgets", pattern: "src/widgets/**" },
         { type: "features", pattern: "src/features/**" },
         { type: "entities", pattern: "src/entities/**" },
@@ -32,8 +33,16 @@ export default defineConfig([
               allow: {
                 to: {
                   element: {
-                    types: ["app", "widgets", "features", "entities", "shared"],
+                    types: ["app", "screens", "widgets", "features", "entities", "shared"],
                   },
+                },
+              },
+            },
+            {
+              from: { element: { type: "screens" } },
+              allow: {
+                to: {
+                  element: { types: ["screens", "widgets", "features", "entities", "shared"] },
                 },
               },
             },
